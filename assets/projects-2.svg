@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="139" viewBox="0 0 180 126" preserveAspectRatio="xMinYMid meet">
+<title>TypeScript by repository</title>
+<path fill="#4997e3" d="M0,126L40,3.07317L51,36.87805L22,126ZM44,76.82927L54,46.09756L80,126L60,126ZM45,0L67,0L90,65L113,0L135,0L94,126L86,126ZM152.0355,40.06032L140,3.07317L129,36.87805L139.51228,69.18409Z"/>
+<path fill="#c487de" d="M180,126L152.0355,40.06032L139.51228,69.18409L158,126Z"/>
+<path d="M22,126L0,126L31.86,95.69854Z" fill="#fff" opacity="0.19"/>
+<path d="M0,126L31.86,95.69854L15.2,79.2878Z" fill="#000" opacity="0.09"/>
+<path d="M31.86,95.69854L15.2,79.2878L44.33,57.3761Z" fill="#fff" opacity="0.04"/>
+<path d="M15.2,79.2878L44.33,57.3761L30.4,32.57561Z" fill="#000" opacity="0.16"/>
+<path d="M44.33,57.3761L30.4,32.57561L51,36.87805Z" fill="#fff" opacity="0.27"/>
+<path d="M30.4,32.57561L51,36.87805L40,3.07317Z" fill="#fff" opacity="0.11"/>
+<path d="M54,46.09756L44,76.82927L66.48,84.45073Z" fill="#000" opacity="0.04"/>
+<path d="M44,76.82927L66.48,84.45073L52.96,104.36488Z" fill="#fff" opacity="0.23"/>
+<path d="M66.48,84.45073L52.96,104.36488L80,126Z" fill="#000" opacity="0.14"/>
+<path d="M52.96,104.36488L80,126L60,126Z" fill="#fff" opacity="0.12"/>
+<path d="M45,0L67,0L54.84,30.24Z" fill="#fff" opacity="0.19"/>
+<path d="M67,0L54.84,30.24L79.65,35.75Z" fill="#fff" opacity="0.04"/>
+<path d="M54.84,30.24L79.65,35.75L70.42,78.12Z" fill="#000" opacity="0.14"/>
+<path d="M79.65,35.75L70.42,78.12L90,65Z" fill="#fff" opacity="0.11"/>
+<path d="M70.42,78.12L90,65L90,106Z" fill="#000" opacity="0.08"/>
+<path d="M70.42,78.12L90,106L86,126Z" fill="#fff" opacity="0.12"/>
+<path d="M86,126L90,106L94,126Z" fill="#fff" opacity="0.22"/>
+<path d="M135,0L113,0L125.16,30.24Z" fill="#fff" opacity="0.22"/>
+<path d="M113,0L125.16,30.24L100.35,35.75Z" fill="#fff" opacity="0.04"/>
+<path d="M125.16,30.24L100.35,35.75L109.58,78.12Z" fill="#000" opacity="0.1"/>
+<path d="M100.35,35.75L109.58,78.12L90,65Z" fill="#fff" opacity="0.13"/>
+<path d="M109.58,78.12L90,65L90,106Z" fill="#fff" opacity="0.21"/>
+<path d="M109.58,78.12L90,106L94,126Z" fill="#fff" opacity="0.03"/>
+<path d="M158,126L180,126L148.14,95.69854Z" fill="#fff" opacity="0.21"/>
+<path d="M180,126L148.14,95.69854L164.8,79.2878Z" fill="#fff" opacity="0.04"/>
+<path d="M148.14,95.69854L164.8,79.2878L135.67,57.3761Z" fill="#000" opacity="0.12"/>
+<path d="M164.8,79.2878L135.67,57.3761L149.6,32.57561Z" fill="#fff" opacity="0.17"/>
+<path d="M135.67,57.3761L149.6,32.57561L129,36.87805Z" fill="#000" opacity="0.05"/>
+<path d="M149.6,32.57561L129,36.87805L140,3.07317Z" fill="#fff" opacity="0.11"/>
+</svg>

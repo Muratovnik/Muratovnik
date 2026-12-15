@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<title>Go · 7.76%</title>
+<style>
+      text { fill:#353e49 }
+      @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }
+      @media (max-width:90px) {
+        image,path { transform:translateX(-4px) }
+        text { font-size:14px; transform:translateX(-9px) }
+      }
+      @media (max-width:73px) {
+        image,path { transform:translate(-5px,-10px) }
+        text { font-size:13px; transform:translate(-24px,13px); text-anchor:middle }
+        rect { width:2px; transform:translateY(-10px) }
+      }
+      @media (max-width:40px) {
+        image,path { transform:translate(-3px,-7px) scale(.85) }
+        text { font-size:11px; transform:translate(-26px,12px) }
+      }
+    </style>
+<rect y="14" width="3" height="20" fill="#10c0d8"/>
+<metadata>Icon from https://cdn.jsdelivr.net/npm/material-icon-theme@5.29.0/icons/go.svg
+The MIT License (MIT)
+Copyright (c) 2025 Material Extensions
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</metadata>
+<image width="28" height="28" x="10" y="10" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHBhdGggZmlsbD0iIzAwYWNjMSIgZD0iTTIgMTJoNHYySDJ6bS0yIDRoNnYySDB6bTQgNGgydjJINHptMTYuOTU0LTVIMTR2M2gzLjIzOWE0LjQyIDQuNDIgMCAwIDEtMy41MzEgMiAyLjY1IDIuNjUgMCAwIDEtMi4wNTMtLjg1OCAyLjg2IDIuODYgMCAwIDEtLjYyOC0yLjI4QTQuNTE1IDQuNTE1IDAgMCAxIDE1LjI5MiAxM2EyLjczIDIuNzMgMCAwIDEgMS43NDkuNTg0bDIuOTYyLTEuMTg1QTUuNiA1LjYgMCAwIDAgMTUuMjkyIDEwYTcuNTI2IDcuNTI2IDAgMCAwLTcuMjQzIDYuNSA1LjYxNCA1LjYxNCAwIDAgMCA1LjY1OSA2LjUgNy41MjYgNy41MjYgMCAwIDAgNy4yNDMtNi41IDYuNCA2LjQgMCAwIDAgLjAwMy0xLjUiLz48cGF0aCBmaWxsPSIjMDBhY2MxIiBkPSJNMjYuMjkyIDEwYTcuNTI2IDcuNTI2IDAgMCAwLTcuMjQzIDYuNSA1LjYxNCA1LjYxNCAwIDAgMCA1LjY1OSA2LjUgNy41MjYgNy41MjYgMCAwIDAgNy4yNDMtNi41IDUuNjE0IDUuNjE0IDAgMCAwLTUuNjU5LTYuNW0yLjY4MSA2LjEzN0E0LjUxNSA0LjUxNSAwIDAgMSAyNC43MDggMjBhMi42NSAyLjY1IDAgMCAxLTIuMDUzLS44NTggMi44NiAyLjg2IDAgMCAxLS42MjgtMi4yOEE0LjUxNSA0LjUxNSAwIDAgMSAyNi4yOTIgMTNhMi42NSAyLjY1IDAgMCAxIDIuMDUzLjg1OCAyLjg2IDIuODYgMCAwIDEgLjYyOCAyLjI4WiIvPjwvc3ZnPg=="/>
+<text x="43" y="30" font-size="16" font-family="Arial, sans-serif" font-weight="600">8%</text>
+</svg>

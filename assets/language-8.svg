@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<title>Other · 0.84%</title>
+<style>
+      text { fill:#353e49 }
+      @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }
+      @media (max-width:90px) {
+        image,path { transform:translateX(-4px) }
+        text { font-size:14px; transform:translateX(-9px) }
+      }
+      @media (max-width:73px) {
+        image,path { transform:translate(-5px,-10px) }
+        text { font-size:13px; transform:translate(-24px,13px); text-anchor:middle }
+        rect { width:2px; transform:translateY(-10px) }
+      }
+      @media (max-width:40px) {
+        image,path { transform:translate(-3px,-7px) scale(.85) }
+        text { font-size:11px; transform:translate(-26px,12px) }
+      }
+    </style>
+<rect y="14" width="3" height="20" fill="#8f9eae"/>
+<path d="M17 24h.1m6.9 0h.1m6.9 0h.1" stroke="#8f9eae" stroke-width="4" stroke-linecap="round"/>
+<text x="43" y="30" font-size="16" font-family="Arial, sans-serif" font-weight="600">1%</text>
+</svg>

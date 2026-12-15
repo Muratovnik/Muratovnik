@@ -1,6 +1,7 @@
-import {readFile, writeFile} from 'node:fs/promises';
+import {mkdir, readdir, readFile, unlink, writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
+import {glass} from './glass.mjs';
 
 const user = 'Muratovnik';
 const github = 'https://api.github.com';
@@ -37,20 +38,47 @@ async function pages(path) {
   }
 }
 
+const colors = ['#ffb341','#398ded','#40bd86','#10c0d8','#f2754b','#e7d845','#ac79df','#8f9eae'];
+const projectColors = ['#4997e3','#f5ae56','#47b89d','#c487de','#ec6c70','#59b9da','#aec85a','#ed9aca'];
+const rank = (a, b) => b.bytes - a.bytes || a.name.localeCompare(b.name);
+function percent(fraction, digits) {
+  const value = (100 * fraction).toFixed(digits);
+  return (Number(value) ? value : '&lt;' + 10 ** -digits) + '%';
+}
+
 export function languageShares(tables) {
   const totals = new Map();
-  for (const table of tables) {
+  for (const table of tables.values()) {
     for (const [name, bytes] of Object.entries(table)) {
       if (count(bytes)) totals.set(name, (totals.get(name) || 0) + bytes);
     }
   }
   if (!totals.size) throw new Error('No language data');
-  const ranked = [...totals].sort(([a,x],[b,y]) => y - x || a.localeCompare(b));
-  const sum = rows => rows.reduce((total, [,bytes]) => total + bytes, 0);
+  const ranked = [...totals].map(([name, bytes]) => ({name, bytes})).sort(rank);
+  const sum = rows => rows.reduce((total, row) => total + row.bytes, 0);
   const all = sum(ranked);
-  const groups = ranked.slice(0, 7);
-  if (ranked.length > groups.length) groups.push(['Other', sum(ranked.slice(groups.length))]);
-  return groups.map(([name,bytes]) => ({name, fraction:bytes / all}));
+  const groups = ranked.slice(0, 7).map(row => [row]);
+  if (ranked.length > groups.length) groups.push(ranked.slice(groups.length));
+  const projects = new Map();
+  return groups.map((group, i) => {
+    const name = i === 7 ? 'Other' : group[0].name;
+    const total = sum(group);
+    const members = group.map(row => row.name);
+    const details = [];
+    for (const [repo, table] of tables) {
+      const bytes = members.reduce((n, key) => n + (table[key] ?? 0), 0);
+      if (bytes) details.push({name:repo, bytes, fraction:bytes / total});
+    }
+    for (const row of details.sort(rank)) {
+      if (!projects.has(row.name)) projects.set(row.name, projects.size);
+      const index = projects.get(row.name);
+      row.key = 'key-' + (index + 1) + '.svg';
+      row.color = projectColors[index] ?? 'hsl(' + Math.round(index * 137.5 % 360) + ',60%,60%)';
+    }
+    const slug = name.toLowerCase().replaceAll('#', '-sharp').replaceAll('+', '-plus')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return {name, members, fraction:total / all, details, color:colors[i], anchor:'lang-' + slug};
+  });
 }
 
 export async function legend(languages) {
@@ -60,9 +88,10 @@ export async function legend(languages) {
     throw new Error('Missing Material Icon Theme license');
   }
   const aliases = new Map([['Shell', 'shellscript'], ['Batchfile', 'bat']]);
-  return Promise.all(languages.map(async ({name:language, fraction}, index) => {
-    const percent = fraction < 0.005 ? '&lt;1%' : Math.round(100*fraction) + '%';
-    if (language === 'Other') return {html:'Other&nbsp;' + percent};
+  return Promise.all(languages.map(async ({name:language}) => {
+    if (language === 'Other') {
+      return '<path d="M17 24h.1m6.9 0h.1m6.9 0h.1" stroke="#8f9eae" stroke-width="4" stroke-linecap="round"/>';
+    }
     const key = aliases.get(language) ?? language.toLowerCase().replaceAll('#', 'sharp')
       .replaceAll('+', 'p').replaceAll(' ', '');
     const icon = languageIds[key] ?? key;
@@ -72,35 +101,51 @@ export async function legend(languages) {
     const src = iconTheme + 'icons/' + name;
     const svg = await get(src, true);
     if (!svg.includes('<svg') || !svg.includes('</svg>')) throw new Error('Missing ' + name);
-    const label = escapeText(language) + ' · ' + (fraction*100).toFixed(2) + '%';
-    const width = fraction >= 0.995 ? 74 : fraction >= 0.095 || fraction < 0.005 ? 64 : 55;
-    const filename = 'language-' + (index + 1) + '.svg';
-    // Keep each percentage and its icon together when GitHub wraps the line.
-    const image = [
-      '<svg xmlns="http://www.w3.org/2000/svg" width="' + width + '" height="30">',
-      '<title>' + label + '</title>',
-      '<metadata>Icon from ' + src + '\n' + escapeText(license) + '</metadata>',
-      '<style>text { fill:#353e49 } @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }</style>',
-      '<image width="26" height="26" y="2" href="data:image/svg+xml;base64,' +
-        Buffer.from(svg).toString('base64') + '"/>',
-      '<text x="30" y="20" font-size="15" font-family="Arial, sans-serif">' + percent + '</text>',
-      '</svg>', ''
-    ].join('\n');
-    return {image, filename, html:'<img src="./' + filename + '" alt="' + label +
-      '" title="' + label + '" align="middle">'};
+    return '<metadata>Icon from ' + src + '\n' + escapeText(license) + '</metadata>\n' +
+      '<image width="28" height="28" x="10" y="10" href="data:image/svg+xml;base64,' +
+      Buffer.from(svg).toString('base64') + '"/>';
   }));
+}
+
+function badge(row, label, icon) {
+  return [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">',
+    '<title>' + label + '</title>',
+    `<style>
+      text { fill:#353e49 }
+      @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }
+      @media (max-width:90px) {
+        image,path { transform:translateX(-4px) }
+        text { font-size:14px; transform:translateX(-9px) }
+      }
+      @media (max-width:73px) {
+        image,path { transform:translate(-5px,-10px) }
+        text { font-size:13px; transform:translate(-24px,13px); text-anchor:middle }
+        rect { width:2px; transform:translateY(-10px) }
+      }
+      @media (max-width:40px) {
+        image,path { transform:translate(-3px,-7px) scale(.85) }
+        text { font-size:11px; transform:translate(-26px,12px) }
+      }
+    </style>`,
+    '<rect y="14" width="3" height="20" fill="' + row.color + '"/>',
+    icon,
+    '<text x="43" y="30" font-size="16" font-family="Arial, sans-serif" font-weight="600">' +
+      percent(row.fraction, 0) + '</text>',
+    '</svg>', ''
+  ].join('\n');
 }
 
 export async function collectRepositories() {
   const repos = await pages('/users/' + user + '/repos?type=owner');
-  const tables = [];
+  const tables = new Map();
   const assets = new Set();
   let downloads = 0;
   for (const repo of repos) {
     if (repo.fork || repo.private || repo.archived || repo.owner.login !== user ||
         repo.name.toLowerCase() === user.toLowerCase()) continue;
     const path = '/repos/' + user + '/' + encodeURIComponent(repo.name);
-    tables.push(await get(github + path + '/languages'));
+    tables.set(repo.name, await get(github + path + '/languages'));
     for (const release of await pages(path + '/releases')) {
       if (release.draft || release.prerelease) continue;
       const files = release.assets.length >= 30
@@ -114,7 +159,7 @@ export async function collectRepositories() {
     }
   }
   if (!assets.size) throw new Error('No release packages');
-  return {languages:languageShares(tables), downloads, repositories:tables.length};
+  return {languages:languageShares(tables), downloads, repositories:tables.size};
 }
 
 export function thunderstoreDownloads(feed) {
@@ -125,24 +170,6 @@ export function thunderstoreDownloads(feed) {
     throw new Error('Missing or duplicate package versions');
   }
   return versions.reduce((sum, v) => sum + count(v.downloads), 0);
-}
-
-function strip(languages) {
-  const colors = new Map([
-    ['Python','#3977a9'], ['TypeScript','#339acd'], ['Vue','#42b883'], ['Go','#00b9c9'],
-    ['Rust','#e87349'], ['JavaScript','#e9b51b'], ['C#','#7661b7'], ['Other','#8d99a6']
-  ]);
-  const palette = ['#b472bc','#ba6047','#648be2','#c09229','#479888','#8989a9','#3896a1'];
-  let x = 0;
-  const bars = languages.map(({name,fraction}, i) => {
-    const width = fraction * 100;
-    const rect = '<rect x="' + x.toFixed(5) + '%" width="' + width.toFixed(5) +
-      '%" height="100%" fill="' + (colors.get(name) ?? palette[i]) + '"/>';
-    x += width;
-    return rect;
-  });
-  return ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="12" viewBox="0 0 800 12">',
-    '<title>Share of code by language in public repositories, in bytes</title>', ...bars, '</svg>', ''].join('\n');
 }
 
 const query = encodeURIComponent('author:' + user + ' is:pr is:public is:merged');
@@ -165,26 +192,63 @@ export async function mergedPRs() {
   throw new Error('Pull request total changed, retry');
 }
 
+function reportSection(row, chart) {
+  const title = row.name === 'Other' ? 'Other languages' : escapeText(row.name);
+  const links = row.details.map(repo =>
+    `<img src="./assets/${repo.key}" alt=""> <a href="https://github.com/${user}/${repo.name}">${repo.name}</a>` +
+    ` &nbsp; <strong>${percent(repo.fraction, 1)}</strong>`);
+  return [
+    `<a name="${row.anchor}"></a>`, '',
+    `## ${title}`, '',
+    `<p><a href="https://github.com/${user}">← All languages</a> &emsp; ${percent(row.fraction, 2)}&nbsp;of&nbsp;all&nbsp;code</p>`, '',
+    ...(row.name === 'Other' ? [row.members.map(escapeText).join(', '), ''] : []),
+    `<p><img align="left" width="24%" height="${Math.max(124, links.length * 26)}" src="./assets/${chart}" alt="${title} by repository">`,
+    links.join('<br>\n') + '<br clear="all"></p>', ''
+  ].join('\n');
+}
+
 export function render(source, repos, store, prs, icons) {
   const begin = '<!-- profile:begin -->';
   const end = '<!-- profile:end -->';
   if (source.split(begin).length !== 2 || source.split(end).length !== 2 ||
       source.indexOf(end) < source.indexOf(begin)) throw new Error('Check README markers');
-  const breakdown = 'GitHub Releases ' + format(repos.downloads) + ' · Thunderstore ' + format(store);
-  const stats = '<strong title="' + breakdown + '">' + format(repos.downloads + store) +
+  const stats = '<strong>' + format(repos.downloads + store) +
     '</strong>&nbsp;package&nbsp;downloads&emsp; <a href="https://github.com/search?type=pullrequests&amp;q=' +
     query + '"><strong>' + format(prs.total) + '</strong>&nbsp;merged&nbsp;PRs</a>' +
-    (prs.repositories ? ' across <strong>' + prs.repositories + '</strong>&nbsp;repositories' : '');
-  const caption = 'Code by language in ' + repos.repositories + ' public repositories, measured in bytes';
-  const summary = repos.languages.map(({name,fraction}) =>
-    escapeText(name) + ' ' + (fraction*100).toFixed(1) + '%').join(', ');
-  const section = [begin, '<p>' + stats + '</p>', '',
-    '<p><img width="100%" src="./languages.svg" alt="' + caption + ' · ' +
-      summary + '" title="' + caption + '"><br>',
-    icons.map(icon => icon.html).join('&ensp; ') + '</p>', end].join('\n');
+    (prs.repositories ? ' across&nbsp;<strong>' + prs.repositories + '</strong>&nbsp;repositories' : '');
+  const caption = 'Code by language in public repositories, measured in bytes';
+  const assets = new Map();
+  const report = [
+    '# Code by language', '',
+    'The area of each colour in the profile logo shows a language’s share of code by byte count. ' +
+    'Each chart below splits that language across public repositories. ' +
+    'Forks, archived repositories and this profile are excluded.', ''
+  ];
+  const entries = repos.languages.map((row, i) => {
+    const label = escapeText(row.name) + ' · ' + percent(row.fraction, 2);
+    const filename = 'language-' + (i + 1) + '.svg';
+    const chart = 'projects-' + (i + 1) + '.svg';
+    assets.set(filename, badge(row, label, icons[i]));
+    assets.set(chart, glass(row.details, escapeText(row.name) + ' by repository'));
+    for (const repo of row.details) {
+      assets.set(repo.key, '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10">' +
+        `<rect width="10" height="10" fill="${repo.color}"/></svg>\n`);
+    }
+    report.push(reportSection(row, chart));
+    return `<a href="./languages.md#${row.anchor}"><img src="./assets/${filename}" width="15%" height="48" alt="${label}" title="${label}" align="middle"></a>`;
+  });
+  assets.set('languages.svg', glass(repos.languages, caption));
+  const section = [
+    begin,
+    `<p><a href="./languages.md"><img align="left" width="27%" height="139" src="./assets/languages.svg" alt="${caption}" title="${caption}"></a>`,
+    `<strong>Code&nbsp;by&nbsp;language</strong> &ensp; ${repos.repositories}&nbsp;repositories<br>`,
+    entries.slice(0, 4).join('') + (entries.length > 4 ? '<br>\n' + entries.slice(4).join('') : ''),
+    '<br clear="all"></p>', '',
+    '<p>' + stats + '&emsp; <a href="mailto:el.muratovnik@gmail.com">Email</a></p>', end
+  ].join('\n');
   return {
     readme:source.slice(0,source.indexOf(begin)) + section + source.slice(source.indexOf(end)+end.length),
-    image:strip(repos.languages), icons:icons.filter(icon=>icon.filename)
+    report:report.join('\n'), assets
   };
 }
 
@@ -199,7 +263,14 @@ export async function build(source) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const target = new URL('README.md',import.meta.url);
   const result = await build(await readFile(target,'utf8'));
-  for (const {filename,image} of result.icons) await writeFile(new URL(filename,target),image);
-  await writeFile(new URL('languages.svg',import.meta.url), result.image);
+  const folder = new URL('assets/', target);
+  await mkdir(folder, {recursive:true});
+  for (const [filename, image] of result.assets) await writeFile(new URL(filename, folder), image);
+  for (const filename of await readdir(folder)) {
+    if (/^(language|projects|key)-\d+\.svg$/.test(filename) && !result.assets.has(filename)) {
+      await unlink(new URL(filename, folder));
+    }
+  }
+  await writeFile(new URL('languages.md', target), result.report);
   await writeFile(target, result.readme);
 }
