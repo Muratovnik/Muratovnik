@@ -215,7 +215,7 @@ export function render(source, repos, store, prs, icons) {
   const stats = '<strong>' + format(repos.downloads + store) +
     '</strong>&nbsp;package&nbsp;downloads&emsp; <a href="https://github.com/search?type=pullrequests&amp;q=' +
     query + '"><strong>' + format(prs.total) + '</strong>&nbsp;merged&nbsp;PRs</a>' +
-    (prs.repositories ? ' across&nbsp;<strong>' + prs.repositories + '</strong>&nbsp;repositories' : '');
+    (prs.repositories ? '&nbsp;in&nbsp;<strong>' + prs.repositories + '</strong>&nbsp;repositories' : '');
   const caption = 'Code by language in public repositories, measured in bytes';
   const assets = new Map();
   const report = [
