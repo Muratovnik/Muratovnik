@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="198" height="139" viewBox="0 0 180 126" preserveAspectRatio="xMinYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
 <title>Python by repository</title>
+<svg width="100%" height="100%" viewBox="0 0 180 126" preserveAspectRatio="xMinYMid meet">
 <path fill="#4997e3" d="M0,126L40,3.07317L51,36.87805L22,126ZM44,76.82927L54,46.09756L80,126L60,126ZM45,0L67,0L90,65L113,0L135,0L113.1333,67.20009L87.84934,126L86,126ZM140.30493,4.01027L140,3.07317L137.79795,9.84045Z"/>
 <path fill="#f5ae56" d="M113.1333,67.20009L94,126L87.84934,126ZM155.2482,49.93349L140.30493,4.01027L137.79795,9.84045L129,36.87805L142.72498,79.05726Z"/>
 <path fill="#47b89d" d="M171.95665,101.2814L155.2482,49.93349L142.72498,79.05726L158,126L161.32765,126Z"/>
@@ -35,4 +36,5 @@
 <path d="M164.8,79.2878L135.67,57.3761L149.6,32.57561Z" fill="#fff" opacity="0.17"/>
 <path d="M135.67,57.3761L149.6,32.57561L129,36.87805Z" fill="#000" opacity="0.05"/>
 <path d="M149.6,32.57561L129,36.87805L140,3.07317Z" fill="#fff" opacity="0.11"/>
+</svg>
 </svg>

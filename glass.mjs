@@ -95,10 +95,13 @@ const shading = [
 ].join('\n');
 
 export function glass(rows, title) {
+  // GitHub overrides image height with auto. Keep the aspect ratio on the
+  // inner SVG so the space beside the mark stays reserved for both rows.
   return [
-    '<svg xmlns="http://www.w3.org/2000/svg" width="198" height="139" viewBox="0 0 180 126" preserveAspectRatio="xMinYMid meet">',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">',
     `<title>${title}</title>`,
+    '<svg width="100%" height="100%" viewBox="0 0 180 126" preserveAspectRatio="xMinYMid meet">',
     ...segments(rows).map((parts, i) => `<path fill="${rows[i].color}" d="${path(parts)}"/>`),
-    shading, '</svg>', ''
+    shading, '</svg>', '</svg>', ''
   ].join('\n');
 }
