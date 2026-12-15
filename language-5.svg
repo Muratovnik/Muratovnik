@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="30">
+<title>Rust · 5.81%</title>
+<metadata>Icon from https://cdn.jsdelivr.net/npm/material-icon-theme@5.29.0/icons/rust.svg
+The MIT License (MIT)
+Copyright (c) 2025 Material Extensions
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</metadata>
+<style>text { fill:#353e49 } @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }</style>
+<image width="26" height="26" y="2" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHBhdGggZmlsbD0iI2ZmNzA0MyIgZD0ibTMwIDEyLTQtMlY2aC00bC0yLTQtNCAyLTQtMi0yIDRINnY0bC00IDIgMiA0LTIgNCA0IDJ2NGg0bDIgNCA0LTIgNCAyIDItNGg0di00bDQtMi0yLTRaTTYgMTZhOS45IDkuOSAwIDAgMSAuODQyLTRIMTB2OEg2Ljg0MkE5LjkgOS45IDAgMCAxIDYgMTZtMTAgMTBhOS45OCA5Ljk4IDAgMCAxLTcuOTc4LTRIMTZ2LTJoLTJ2LTJoNGMuODE5LjgxOS4yOTcgMi4zMDggMS4xNzkgMy4zN2ExLjg5IDEuODkgMCAwIDAgMS40Ni42M2gzLjM0QTkuOTggOS45OCAwIDAgMSAxNiAyNm0tMi0xMnYtMmg0YTEgMSAwIDAgMSAwIDJabTExLjE1OCA2SDI0YTIuMDA2IDIuMDA2IDAgMCAxLTItMiAyIDIgMCAwIDAtMi0yIDMgMyAwIDAgMCAzLTNxMC0uMDgtLjAwNC0uMTYxQTMuMTE1IDMuMTE1IDAgMCAwIDE5LjgzIDEwSDguMDIyYTkuOTg2IDkuOTg2IDAgMCAxIDE3LjEzNiAxMCIvPjwvc3ZnPg=="/>
+<text x="30" y="20" font-size="15" font-family="Arial, sans-serif">6%</text>
+</svg>

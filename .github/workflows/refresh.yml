@@ -1,0 +1,29 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+
+permissions:
+  contents: write
+
+concurrency: refresh-profile
+
+jobs:
+  update:
+    if: github.repository == 'Muratovnik/Muratovnik' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - run: node refresh.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save updated profile
+        run: |
+          git add -- README.md languages.svg 'language-[1-7].svg'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: refresh profile statistics'
+          git push
