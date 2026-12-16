@@ -6,7 +6,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Python
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 37.96%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 37.95%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="156" src="./assets/projects-1.svg" alt="Python by repository">
 <img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>76.4%</strong><br>
@@ -20,7 +20,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## TypeScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 36.02%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 36.01%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-2.svg" alt="TypeScript by repository">
 <img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>85.2%</strong><br>
@@ -50,7 +50,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Rust
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.81%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.84%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-5.svg" alt="Rust by repository">
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
