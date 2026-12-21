@@ -41,7 +41,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Go
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 7.72%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 7.71%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-4.svg" alt="Go by repository">
 <img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
