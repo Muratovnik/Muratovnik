@@ -5,5 +5,5 @@
 <a href="./languages.md#lang-rust"><img src="./assets/language-5.svg" width="15%" height="48" alt="Rust · 5.83%" title="Rust · 5.83%" align="middle"></a><a href="./languages.md#lang-javascript"><img src="./assets/language-6.svg" width="15%" height="48" alt="JavaScript · 2.22%" title="JavaScript · 2.22%" align="middle"></a><a href="./languages.md#lang-c-sharp"><img src="./assets/language-7.svg" width="15%" height="48" alt="C# · 1.15%" title="C# · 1.15%" align="middle"></a><a href="./languages.md#lang-other"><img src="./assets/language-8.svg" width="15%" height="48" alt="Other · 0.84%" title="Other · 0.84%" align="middle"></a>
 <br clear="all"></p>
 
-<p><strong>3,092</strong>&nbsp;package&nbsp;downloads&emsp; <a href="https://github.com/search?type=pullrequests&amp;q=author%3AMuratovnik%20is%3Apr%20is%3Apublic%20is%3Amerged"><strong>32</strong>&nbsp;merged&nbsp;PRs</a>&nbsp;in&nbsp;<strong>7</strong>&nbsp;repositories&emsp; <a href="mailto:el.muratovnik@gmail.com">Email</a></p>
+<p><strong>3,123</strong>&nbsp;package&nbsp;downloads&emsp; <a href="https://github.com/search?type=pullrequests&amp;q=author%3AMuratovnik%20is%3Apr%20is%3Apublic%20is%3Amerged"><strong>32</strong>&nbsp;merged&nbsp;PRs</a>&nbsp;in&nbsp;<strong>7</strong>&nbsp;repositories&emsp; <a href="mailto:el.muratovnik@gmail.com">Email</a></p>
 <!-- profile:end -->
