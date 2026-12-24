@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
-<title>Vue · 8.18%</title>
+<title>Vue · 8.53%</title>
 <style>
       text { fill:#353e49 }
       @media (prefers-color-scheme:dark) { text { fill:#e6edf3 } }
@@ -29,5 +29,5 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 </metadata>
 <image width="28" height="28" x="10" y="10" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzQxYjg4MyIgZD0iTTEuNzkxIDMuODUxIDEyIDIxLjQ3MSAyMi4yMDkgMy45MzZWMy44NUgxOC4yNGwtNi4xOCAxMC42MTZMNS45MDYgMy44NTF6Ii8+PHBhdGggZmlsbD0iIzM1NDk1ZSIgZD0ibTUuOTA3IDMuODUxIDYuMTUyIDEwLjYxN0wxOC4yNCAzLjg1MWgtMy43MjNMMTIuMDg0IDguMDMgOS42NiAzLjg1eiIvPjwvc3ZnPg=="/>
-<text x="43" y="30" font-size="16" font-family="Arial, sans-serif" font-weight="600">8%</text>
+<text x="43" y="30" font-size="16" font-family="Arial, sans-serif" font-weight="600">9%</text>
 </svg>
