@@ -6,41 +6,41 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## TypeScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 37.40%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 38.71%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-1.svg" alt="TypeScript by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>84.7%</strong><br>
-<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>15.3%</strong><br clear="all"></p>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>87.4%</strong><br>
+<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>12.6%</strong><br clear="all"></p>
 
 <a name="lang-python"></a>
 
 ## Python
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.51%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.80%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="130" src="./assets/projects-2.svg" alt="Python by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>84.2%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>13.3%</strong><br>
-<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>1.4%</strong><br>
-<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>0.8%</strong><br>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>86.4%</strong><br>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>11.6%</strong><br>
+<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>1.2%</strong><br>
+<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>0.7%</strong><br>
 <img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>0.2%</strong><br clear="all"></p>
 
 <a name="lang-vue"></a>
 
 ## Vue
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 8.53%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 8.76%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-3.svg" alt="Vue by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>82.3%</strong><br>
-<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>17.4%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>0.3%</strong><br clear="all"></p>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>85.4%</strong><br>
+<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>14.4%</strong><br>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>0.2%</strong><br clear="all"></p>
 
 <a name="lang-go"></a>
 
 ## Go
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 8.31%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 7.07%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-4.svg" alt="Go by repository">
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
@@ -49,7 +49,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Rust
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.87%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.55%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-5.svg" alt="Rust by repository">
 <img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
@@ -58,19 +58,19 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## JavaScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 2.31%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 2.25%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-6.svg" alt="JavaScript by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>47.4%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>40.6%</strong><br>
-<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>8.1%</strong><br>
-<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>3.9%</strong><br clear="all"></p>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>53.6%</strong><br>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>35.9%</strong><br>
+<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>7.1%</strong><br>
+<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>3.4%</strong><br clear="all"></p>
 
 <a name="lang-c-sharp"></a>
 
 ## C#
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 1.20%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 1.02%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-7.svg" alt="C# by repository">
 <img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>97.3%</strong><br>
@@ -80,13 +80,13 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Other languages
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 0.88%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 0.84%&nbsp;of&nbsp;all&nbsp;code</p>
 
 CSS, PowerShell, HTML, Shell, NSIS, Batchfile, Handlebars, Makefile
 
 <p><img align="left" width="24%" height="130" src="./assets/projects-8.svg" alt="Other languages by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>57.6%</strong><br>
-<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>22.0%</strong><br>
-<img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>8.7%</strong><br>
-<img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>7.1%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>4.6%</strong><br clear="all"></p>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>61.3%</strong><br>
+<img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>19.6%</strong><br>
+<img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>8.6%</strong><br>
+<img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>6.3%</strong><br>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>4.1%</strong><br clear="all"></p>
