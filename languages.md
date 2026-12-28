@@ -6,7 +6,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## TypeScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 40.53%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 40.51%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-1.svg" alt="TypeScript by repository">
 <img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>80.2%</strong><br>
@@ -17,11 +17,11 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Python
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.20%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.22%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="130" src="./assets/projects-2.svg" alt="Python by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>86.9%</strong><br>
-<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>11.1%</strong><br>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>86.8%</strong><br>
+<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>11.2%</strong><br>
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>1.1%</strong><br>
 <img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>0.7%</strong><br>
 <img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>0.2%</strong><br clear="all"></p>
@@ -41,7 +41,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Go
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 6.68%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 6.67%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-4.svg" alt="Go by repository">
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
@@ -50,7 +50,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Rust
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.25%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.24%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-5.svg" alt="Rust by repository">
 <img src="./assets/key-7.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
