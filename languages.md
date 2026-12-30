@@ -6,22 +6,22 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## TypeScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 40.45%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 40.49%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-1.svg" alt="TypeScript by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>80.2%</strong><br>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>79.9%</strong><br>
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>11.3%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/pinpeck">pinpeck</a> &nbsp; <strong>8.4%</strong><br clear="all"></p>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/pinpeck">pinpeck</a> &nbsp; <strong>8.8%</strong><br clear="all"></p>
 
 <a name="lang-python"></a>
 
 ## Python
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.30%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 35.34%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="130" src="./assets/projects-2.svg" alt="Python by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>86.5%</strong><br>
-<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>11.5%</strong><br>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>86.2%</strong><br>
+<img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>11.8%</strong><br>
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>1.1%</strong><br>
 <img src="./assets/key-5.svg" alt=""> <a href="https://github.com/Muratovnik/gamedesign-skills">gamedesign-skills</a> &nbsp; <strong>0.7%</strong><br>
 <img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>0.2%</strong><br clear="all"></p>
@@ -30,7 +30,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Vue
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 8.36%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 8.33%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-3.svg" alt="Vue by repository">
 <img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>85.5%</strong><br>
@@ -41,7 +41,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Go
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 6.66%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 6.64%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-4.svg" alt="Go by repository">
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
@@ -50,7 +50,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## Rust
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.24%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 5.22%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-5.svg" alt="Rust by repository">
 <img src="./assets/key-7.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>100.0%</strong><br clear="all"></p>
@@ -59,7 +59,7 @@ The area of each colour in the profile logo shows a language’s share of code b
 
 ## JavaScript
 
-<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 2.13%&nbsp;of&nbsp;all&nbsp;code</p>
+<p><a href="https://github.com/Muratovnik">← All languages</a> &emsp; 2.12%&nbsp;of&nbsp;all&nbsp;code</p>
 
 <p><img align="left" width="24%" height="124" src="./assets/projects-6.svg" alt="JavaScript by repository">
 <img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>53.4%</strong><br>
@@ -86,9 +86,9 @@ The area of each colour in the profile logo shows a language’s share of code b
 CSS, PowerShell, HTML, Shell, NSIS, Batchfile, Handlebars, Makefile
 
 <p><img align="left" width="24%" height="156" src="./assets/projects-8.svg" alt="Other languages by repository">
-<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>54.3%</strong><br>
+<img src="./assets/key-1.svg" alt=""> <a href="https://github.com/Muratovnik/valkama">valkama</a> &nbsp; <strong>54.2%</strong><br>
 <img src="./assets/key-2.svg" alt=""> <a href="https://github.com/Muratovnik/routevane">routevane</a> &nbsp; <strong>17.3%</strong><br>
-<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/pinpeck">pinpeck</a> &nbsp; <strong>11.0%</strong><br>
+<img src="./assets/key-3.svg" alt=""> <a href="https://github.com/Muratovnik/pinpeck">pinpeck</a> &nbsp; <strong>11.1%</strong><br>
 <img src="./assets/key-7.svg" alt=""> <a href="https://github.com/Muratovnik/release-kit">release-kit</a> &nbsp; <strong>7.6%</strong><br>
 <img src="./assets/key-6.svg" alt=""> <a href="https://github.com/Muratovnik/tolmach">tolmach</a> &nbsp; <strong>5.6%</strong><br>
 <img src="./assets/key-4.svg" alt=""> <a href="https://github.com/Muratovnik/assay">assay</a> &nbsp; <strong>4.2%</strong><br clear="all"></p>
